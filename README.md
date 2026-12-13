@@ -226,11 +226,3 @@ Sans ouvrir Electron, les tests vérifient :
 | `expired.badssl.com` met du temps à répondre | Le site de test est parfois lent : réessayer. |
 | Une page s'affiche en « Adresse invalide » | Le texte tapé n'est pas une adresse : ajouter le domaine (`.com`, `.tn`…) ou `http://`. |
 
----
-
-## Documentation
-
-- [docs/explications.md](docs/explications.md) : schéma d'une requête (DNS → TCP → TLS → HTTP), Chromium vs notre code, questions/réponses de soutenance.
-- [docs/demo.md](docs/demo.md) : scénario de démonstration de 5 minutes.
-- [docs/fichiers.md](docs/fichiers.md) : rôle de chaque fichier.
-- `Expose_Navigateur_TD1_v2.pptx` : présentation.
