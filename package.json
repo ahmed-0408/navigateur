@@ -1,0 +1,16 @@
+{
+  "name": "navigateur",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Navigateur Electron avec inspecteur réseau et sécurité (DNS, TLS, HTTP brut, audit)",
+  "devDependencies": {
+    "electron": "^45.6.1"
+  },
+  "private": true
+}
