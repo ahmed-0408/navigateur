@@ -1,7 +1,7 @@
 # Navigateur web avec inspecteur réseau et sécurité
 
 > Projet du cours **Administration et Sécurité des Serveurs Web** · ISIMS Sfax · Groupe de TD1
-> **Ahmed Gargouri** et **Mohamed Sahbi Abderrahim**
+> **Ahmed Gargouri** 
 
 Un vrai navigateur, utilisable au quotidien (moteur Chromium via Electron), avec en plus un **inspecteur** qui montre chaque couche d'une requête web : **DNS → TCP → TLS → HTTP**, et l'**audit des en-têtes de sécurité** du serveur.
 
